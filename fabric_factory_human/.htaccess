@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^(app|core|views|database)/ - [F,L]
+RewriteRule ^$ public/index.php [L]
